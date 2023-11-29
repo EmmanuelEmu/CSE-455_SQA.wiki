@@ -2,21 +2,26 @@
 
 **Location:** Department of CSE, JU
 
+
 **Attendees:** 
 
 Md. Mahfujur Rahman Khan (MK) 
+
 Durjoy Kumar Sutrodhar (DS)
+
 Md. Ashraful Morsalin (AM)
+
 Emmanuel Hembrom (EH)
+
 Md. Ashadul Kibria (AK)
 
 
 
 **## Agenda*** 
-1. Project selection discussion*
-2. Choice of programming language*
-3. Selection of the framework for implementation*
-4. Action items for the next meeting*
+1. Project selection discussion
+2. Choice of programming language
+3. Selection of the framework for implementation
+4. Action items for the next meeting
 
 **## Minutes*** 
 **1. Project Selection*** 
