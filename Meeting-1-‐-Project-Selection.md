@@ -1,7 +1,9 @@
-**Date:** 28th November, 2023 *
+**Date:** 28th November, 2023
+***
+
 **Location:** Department of CSE, JU * 
 
-## **Attendees:*** 
+##**Attendees:** 
 
 Md. Mahfujur Rahman Khan (MK)* 
 Durjoy Kumar Sutrodhar (DS)*
@@ -36,6 +38,8 @@ Team members to find different features, advantages, and disadvantages of the se
 **Existing Project Drawbacks:***
 Identify drawbacks of existing projects related to the chosen topic.
 
+***
+
 **Solutions to Drawbacks:*** 
 Discuss and propose solutions to the identified drawbacks.
 
@@ -44,3 +48,5 @@ Conduct a study on documentation tools and report findings.* *
 
 * **Next Steps*** 
 Team members to complete the assigned actions before the next meeting.* 
+
+***
