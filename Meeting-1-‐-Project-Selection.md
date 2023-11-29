@@ -67,7 +67,7 @@ Discuss and propose solutions to the identified drawbacks.
 
 **Documentation Tools Study:**
 
-Conduct a study on documentation tools and report findings.* 
+Conduct a study on documentation tools and report findings.
 
 
 ## **Next Steps** 
