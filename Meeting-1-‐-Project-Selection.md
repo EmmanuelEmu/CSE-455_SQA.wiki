@@ -30,21 +30,21 @@ Md. Ashadul Kibria (AK)
 
 After a thorough discussion, the team decided to develop a Student Management System as the project.
 
-** 2. Programming Language**
+**2. Programming Language**
 
-Python was unanimously selected as the programming language for the project.* 
+Python was unanimously selected as the programming language for the project.
 
 **3. Framework**
 
-The team decided to use Django as the framework for implementation.*
+The team decided to use Django as the framework for implementation.
  
-**## Decisions**
+## **Decisions**
 
 **Listed topic:** Student Management System
 
 **Programming language:** Python
 
-**Framework:** Django**
+**Framework:** Django
  
 
 
