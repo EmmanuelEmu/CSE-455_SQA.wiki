@@ -1,8 +1,8 @@
 **Date:** 28th November, 2023
 
-**Location:** Department of CSE, JU * 
+**Location:** Department of CSE, JU
 
-##**Attendees:** 
+**Attendees:** 
 
 Md. Mahfujur Rahman Khan (MK)* 
 Durjoy Kumar Sutrodhar (DS)*
