@@ -17,7 +17,7 @@ Md. Ashadul Kibria (AK)
 
 
 
-**## Agenda*** 
+**##Agenda**
 1. Project selection discussion
 2. Choice of programming language
 3. Selection of the framework for implementation
