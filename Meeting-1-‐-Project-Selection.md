@@ -1,4 +1,4 @@
-**Date:** 28th November, 2023
+**Date:** 28th November, 2023``
 **Location:** Department of CSE, JU
 
 **Attendees:**
