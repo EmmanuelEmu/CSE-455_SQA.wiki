@@ -5,13 +5,9 @@
 **Attendees:** 
 
 Md. Mahfujur Rahman Khan (MK) 
-
 Durjoy Kumar Sutrodhar (DS)
-
 Md. Ashraful Morsalin (AM)
-
 Emmanuel Hembrom (EH)
-
 Md. Ashadul Kibria (AK)
 
 
