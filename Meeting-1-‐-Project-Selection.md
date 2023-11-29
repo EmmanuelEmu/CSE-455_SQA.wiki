@@ -1,19 +1,20 @@
+**Date:** 28th November, 2023
+**Location:** Department of CSE, JU
 
-Date: 28th November, 2023
-Location: Department of CSE, JU
-
-Attendees:
+**Attendees:**
 
 Md. Mahfujur Rahman Khan (MK)
 Durjoy Kumar Sutrodhar (DS)
 Md. Ashraful Morsalin (AM)
 Emmanuel Hembrom (EH)
 Md. Ashadul Kibria (AK)
+
 Agenda
 Project selection discussion
 Choice of programming language
 Selection of the framework for implementation
 Action items for the next meeting
+
 Minutes
 1. Project Selection
 After a thorough discussion, the team decided to develop a Student Management System as the project.
