@@ -35,7 +35,7 @@ Md. Ashadul Kibria (AK)
 
 **1)** Introduction(chapter-1) will be written by Md. Ashraful Morsalin(AM) and Md. Ashadul Kibria(AK).
 
-**2)**Overall Description(chapter-2) will be written by Md. Mahfujur Rahman Khan(MK).
+**2)** Overall Description(chapter-2) will be written by Md. Mahfujur Rahman Khan(MK).
 
 **3)** Requirements(chapter-3) will be written by Durjoy Kumar Sutrodhar(DS).
 
