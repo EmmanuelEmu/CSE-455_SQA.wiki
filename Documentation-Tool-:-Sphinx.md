@@ -41,7 +41,7 @@ Open the generated HTML documentation in your web browser. The main entry point 
 For better understanding go to:-
           https://www.sphinx-doc.org/en/master/usage/quickstart.html#enumerate
 
-Advantages:
+**Advantages:**
 1.	Generates documentation that is understandable, clear, and presents itself in a consistent, expert manner.
 2.	Offers strong cross-referencing features that make it simple to link between various documentation pages.
 3.	Users can locate pertinent information more easily with the help of the search feature included in generated documentation.
@@ -50,7 +50,7 @@ Advantages:
 
 
 
-Disadvantages: 
+**Disadvantages: **
 1.	There may be a learning curve for those who are new to Sphinx and re-structured text.
 2.	Although customization is possible, more in-depth knowledge of Sphinx internals may be necessary for extensive theming and customization.
 3.	The obligation to use restructured text can turn off users who prefer to use other markup languages.
