@@ -15,53 +15,53 @@ standards can also help to prevent bugs and security vulnerabilities.
 
 ## Indentation
 ### Use 4 space per Indentation level
-### Good
-def example_function():
- if x > 0:
- print("x is positive")
-### Bad - using tabs or different number of spaces
-def example_function():
-↦ if x > 0:
-↦ ↦ print("x is positive")
+    ### Good
+       def example_function():
+         if x > 0:
+           print("x is positive")
+    ### Bad - using tabs or different number of spaces
+        def example_function():
+        ↦if x > 0:
+        ↦ ↦ print("x is positive")
 
 ### Naming convention
-1. **Variables:**
-• Use descriptive names. Don't use single letters unless it's a loop variable.
-• Use lowercase with underscores for readability (snake_case).
-### Good
-user_age = 25
-### Bad - not descriptive
-u = 25
-2. **Constants:**
-Use all uppercase with underscores for constants.
-### Good
-PI = 3.14
-### Bad - not using uppercase
-pi = 3.14
-3. **Functions:**
-Use lower case with underscore
-### Good
-def calculate_area(radius):
- return 3.14 * radius ** 2
-### Bad - not using lowercase or underscores
-def calculateArea(radius):
- return 3.14 * radius ** 2
-4. **Classes:**
-Use CamelCase for class name
-### Good
-class MyClass:
- pass
-### Bad - not using CamelCase
-class my_class:
- pass
-5. **Modules/Scripts:**
-### Good
-import my_module
-### Bad - not using lowercase or underscores
-import myModule
-6. **Packages:**
-User lowercase with no underscore
-### Good
-from mypackage import module
-### Bad - using underscores
-from my_package import module
+ 1. **Variables:**
+    • Use descriptive names. Don't use single letters unless it's a loop variable.
+    • Use lowercase with underscores for readability (snake_case).
+    ### Good
+        user_age = 25
+    ### Bad - not descriptive
+        u = 25
+ 2. **Constants:**
+    Use all uppercase with underscores for constants.
+    ### Good
+       PI = 3.14
+    ### Bad - not using uppercase
+       pi = 3.14
+ 3. **Functions:**
+    Use lower case with underscore
+    ### Good
+        def calculate_area(radius):
+          return 3.14 * radius ** 2
+    ### Bad - not using lowercase or underscores
+        def calculateArea(radius):
+          return 3.14 * radius ** 2
+ 4. **Classes:**
+    Use CamelCase for class name
+    ### Good
+        class MyClass:
+          pass
+    ### Bad - not using CamelCase
+        class my_class:
+          pass
+ 5. **Modules/Scripts:**
+    ### Good
+        import my_module
+    ### Bad - not using lowercase or underscores
+        import myModule
+ 6. **Packages:**
+    User lowercase with no underscore
+    ### Good
+        from mypackage import module
+    ### Bad - using underscores
+        from my_package import module
