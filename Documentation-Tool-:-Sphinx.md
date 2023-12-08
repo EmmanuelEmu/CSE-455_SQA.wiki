@@ -40,7 +40,7 @@ Open the generated HTML documentation in your web browser. The main entry point 
 
 For better understanding go to:-
           https://www.sphinx-doc.org/en/master/usage/quickstart.html#enumerate
-
+# Advantages and disadvantages of sphinx:
 Advantages:
 1.	Generates documentation that is understandable, clear, and presents itself in a consistent, expert manner.
 2.	Offers strong cross-referencing features that make it simple to link between various documentation pages.
