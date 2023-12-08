@@ -10,24 +10,24 @@ Let’s see the installation process of Sphinx:
 First of all, we have to ensure that python is installed in our system. Then we have to open the command prompt and give the following commands:
 
 # To install Sphinx: 
-
-pip install sphinx
+###
+    pip install sphinx
 
 # To verify installation:
-
-sphinx-build –version
+###
+    sphinx-build –version
 
 This command will display the installed Sphinx version.
 
 # To create a sphinx project:
-
-sphinx-quickstart
+###
+    sphinx-quickstart
 
 This command will guide us through the process of setting up a new Sphinx project. It will ask us for information such as project name, version, author, and whether to use the "autodoc" extension or not.
 
 # To build documentation:
-
-make html
+###
+    make html
 
 This command will generate HTML documentation in the _build directory.
 
@@ -40,7 +40,7 @@ Open the generated HTML documentation in your web browser. The main entry point 
 
 For better understanding go to:-
           https://www.sphinx-doc.org/en/master/usage/quickstart.html#enumerate
-# Advantages and disadvantages of sphinx:
+
 Advantages:
 1.	Generates documentation that is understandable, clear, and presents itself in a consistent, expert manner.
 2.	Offers strong cross-referencing features that make it simple to link between various documentation pages.
