@@ -65,3 +65,20 @@ standards can also help to prevent bugs and security vulnerabilities.
         from mypackage import module
     ### Bad - using underscores
         from my_package import module
+
+# Comments and documentation
+### **Comments:**
+Comments are used for explaining parts of the code and are not executed by the Python 
+interpreter. They help programmers understand the logic behind the code.
+
+**1. Single-line comments:**
+### This is a single-line comment
+    variable = 10 /// Another comment for clarity
+**2. Multi-line comments:**
+###   
+    """
+    This is a multi-line comment.
+    It can span multiple lines for more extensive 
+    explanations.
+    """
+    variable = 10
