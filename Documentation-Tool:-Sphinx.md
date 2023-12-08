@@ -1,1 +1,0 @@
-![](https://i0.wp.com/blog.fossasia.org/wp-content/uploads/2017/07/sphinxdoc-450.png?fit=800%2C800&ssl=1)
