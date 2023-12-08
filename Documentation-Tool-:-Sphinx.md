@@ -16,6 +16,7 @@ pip install sphinx
 # To verify installation:
 
 sphinx-build –version
+
 This command will display the installed Sphinx version.
 
 # To create a sphinx project:
