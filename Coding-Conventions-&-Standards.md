@@ -30,7 +30,7 @@ def example_function():
 • Use lowercase with underscores for readability (snake_case).
 ### Good
 user_age = 25
-# Bad - not descriptive
+### Bad - not descriptive
 u = 25
 2. **Constants:**
 Use all uppercase with underscores for constants.
@@ -57,7 +57,7 @@ class my_class:
 5. **Modules/Scripts:**
 ### Good
 import my_module
-# Bad - not using lowercase or underscores
+### Bad - not using lowercase or underscores
 import myModule
 6. **Packages:**
 User lowercase with no underscore
