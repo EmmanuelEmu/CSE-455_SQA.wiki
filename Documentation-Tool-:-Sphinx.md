@@ -50,7 +50,7 @@ For better understanding go to:-
 
 
 
-**Disadvantages: **
+**Disadvantages:**
 1.	There may be a learning curve for those who are new to Sphinx and re-structured text.
 2.	Although customization is possible, more in-depth knowledge of Sphinx internals may be necessary for extensive theming and customization.
 3.	The obligation to use restructured text can turn off users who prefer to use other markup languages.
