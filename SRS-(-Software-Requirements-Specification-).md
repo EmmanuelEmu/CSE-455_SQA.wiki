@@ -29,3 +29,45 @@ The typical risks that a student information management system will encounter ar
 * Server crashes, unavailability of the system and technical issues.
 * Security risk is one of the major problems because hackers can breach the network and get information from the database.
 * The wrong result for the student is mistakenly posted.
+
+# Overall Description
+This section includes details about what is and is not expected of our Student Management System (SMS) in addition to which cases are intentionally unsupported and assumptions that will be used in the creation of the Student Management System (SMS).
+
+## 2.1 User Classes and Characteristics
+The Student Management System (SMS), a web-based application, is intended to manage and arrange various aspects of a student’s life in an educational setting. The SMS primarily caters to two user groups: administrators and students. It provides a centralized platform to manage student records, progress, and academic outcomes.
+
+## 2.2 User Classes and Characteristics
+### 2.2.1 Student
+* Enrolled in the educational institution
+* Access to student dashboard
+* View and update personal information
+* Access results and notices
+* Ability to search for information
+* Ability to generate reports
+### 2.2.2 Administrator
+* Manages the student management system
+* Access to student dashboard
+* Create, edit, and delete student accounts
+* Publish results
+* Manage notices and announcements
+* Generate reports
+
+### 2.3 User Needs
+**1. Student**
+* Using their email address or other pertinent information, quickly create an account.
+* Create a strong password and get secure password recovery option.
+* Easily to the student dashboard after logging in successfully.
+* Update personal data, such as emergency contacts and contact details.
+* Get access to announcements and outcomes that are pertinent to their academic path.
+* Make use of the search feature to find specific information fast.
+* Create reports for your own records and comprehension of your academic progress.
+
+**2. Administrator**
+* Create, modify, and oversee student accounts with efficiency.
+* Assign suitable access privileges according to user roles, such as administrator and student.
+* Accurate data may be easily added, edited, and updated for students’ records..
+* Results will be published and made available to students via the system.
+* Make and oversee announcements, notices, and other critical communications.
+* Produce thorough reports on attendance, academic performance, and other pertinent data.
+
+### 2.4 Operating Environment
