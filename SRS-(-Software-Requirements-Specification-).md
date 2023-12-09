@@ -71,3 +71,5 @@ The Student Management System (SMS), a web-based application, is intended to man
 * Produce thorough reports on attendance, academic performance, and other pertinent data.
 
 ### 2.4 Operating Environment
+**2.4.1 Web Server**
+Nginx or Apache: Use a web server like Nginx or Apache to serve static files and act as a reverse proxy for the Django application. Both servers are well-documented for Django deployment.
