@@ -73,3 +73,208 @@ The Student Management System (SMS), a web-based application, is intended to man
 ### 2.4 Operating Environment
 **2.4.1 Web Server**
 Nginx or Apache: Use a web server like Nginx or Apache to serve static files and act as a reverse proxy for the Django application. Both servers are well-documented for Django deployment.
+
+**2.4.2 Database**
+* **SQLite**: SQLite is a relational database management system (RDBMS) that is self-contained, serverless, and requires no configuration.
+
+**2.4.3 Django project**
+* Django Version: Use the latest stable version of Django. Install it in a virtual environment to manage dependencies.
+* Django App Structure: Organize your Django project into apps representing different components of the SMS (e.g., students, courses, grades).
+* Database Models: Define Django models to represent the data structure of the SMS.
+
+**2.4.4 Front-end**
+* HTML, CSS, JavaScript: Use these languages to create the front-end of the application. Django’s template engine allows you to integrate dynamic conten into your HTML templates.
+* Bootstrap or Other Front-End Frameworks: Utilize front-end frameworks like Bootstrap to enhance the user interface.
+
+**2.4.5 Authentication and Authorization**
+* Django Authentication System: Leverage Django’s built-in authentication system for user authentication.
+* User Roles and Permissions: Implement user roles and permissions to control access to different features of the SMS.
+
+**2.4.6 Deployment and Hosting**
+* **Version Control**: Use a version control system like Git for source code management.
+* **Continuous Integration/Continuous Deployment (CI/CD):** Set up CI/CD pipelines to automate testing and deployment processes.
+* **Docker:** Containerize your Django application using Docker for easier deployment and scalability.
+
+**2.4.7 Security**
+* **SSL/TLS:** Enable HTTPS using an SSL/TLS certificate to secure communication.
+* **Secure Settings:** Configure Django settings for security, including secret key management, secure cookies, etc.
+
+**2.4.8 Monitoring and Logging**
+* **Logging:** Implement logging for debugging and monitoring purposes.
+* **Monitoring Tools:** Use monitoring tools (e.g., Sentry, Prometheus) to track errors and performance metrics.
+
+### 2.5 Implementation Constraints
+1. **User Constraints**
+* Limited concurrent user sessions due to server capacity.
+* Restricted data access based on user roles and permissions.
+* Limited user registration options (e.g., only authorized email addresses).
+2. **System Performance Constraints**
+* Performance limitations on older or low-end devices.
+* Possible restrictions on network bandwidth that could impact response.
+* System scalability constraints with large user base or data volume.
+3. **Data Protection and Storage Contraints**
+* Limited data storage capacity on the server.
+4. **Functionality Constraints**
+* Limited feature set in initial release with phased rollout of additional features.
+* Limited data exchange capabilities with other platforms and applications.
+5. **Additional Constraints**
+* Development budget and resource limitations.
+* Project timeline and delivery schedule constraints.
+* Maintenance and support requirements after initial deployment.
+
+### 2.6 Assumptions
+* There will be dependable internet connectivity available to users.
+* Users will be familiar with the fundamentals of using computers and surfing the web.
+* The educational institution’s network will be the main application for the SMS.
+* Data privacy and security measures will be implemented to protect user information.
+* The SMS will be regularly maintained and updated to ensure optimal performance and security.
+* User registration will be done using valid email addresses or other unique identifiers.
+* Users will follow password security rules and generate strong passwords.
+* Administrators will have the necessary authority and expertise to manage the SMS.
+* Data backups will be performed regularly to prevent data loss.
+
+# Requirements
+## Functional Requirements
+### User Registration
+* Students can register in the system
+* Student needs to provide some personal information like name , date of birth , academic information ,address, email,phone number etc to register.
+**Success:**
+If student provides all required information for registration and after verifying all given information by the authority , If they think that all information provided by the student is valid then registration will be successful.
+**Failure:**
+* If student dose not provide some information those are must required for registration.
+* Fake or invalid information provided by the student.
+* Poor internet connection during registration process or server issue.
+
+### User Authentication
+* Two types of user(Student and Admin) can login in the system.
+* System will varify their ID and Password before login.
+**Success:**
+If user provide valid id and password and the internet connectivity is normal.
+**Failure:**
+* Wrong id and password. registration.
+* Attemp to login as an incorrect user type.
+* Poor internet connection during registration process or server issue.
+
+### Student Dashboard
+* There are two different user interface and access level for two different types of user.
+* Students can view their academic results and profile where admin can manage all student’s information.
+**Success:**
+After login successfully student can view their profile , results and notice.
+**Failure:**
+* Poor internet connection during registration process or server issue.
+
+### Admin Dashboard
+* Admin can see student list, manage all student’s information and see details and search specific student.
+**Success:**
+If the login is successful as admin then they can manage student information ,search,post notice and update result.
+**Failure:**
+* Try to update any information by invalid value.
+* Search any information that doesn't exist.
+* Poor internet connection during registration process or server issue.
+
+### Student Information Management
+* Admins can add, delete, or update student information like student id, name,update result etc.
+* Admins can search for a specific student based on criteria like name or ID or department or hall.
+**Success:[itemsep=0.1pt]**
+* Admin successfully adds, deletes, or updates student information by providing valid values.
+* Admin searches for a specific student based on criteria like name, ID, department, or hall.
+**Failure:**
+* Poor internet connection during registration process or server issue.
+* Try add or update any information by invalid value.
+
+### Results and Notices
+* Students can see their academic result which are uploaded by admin.
+* When admin post any notice all the students can see it.
+**Success:**
+* Students can view their academic results uploaded by the admin.
+* Students see notices posted by the admin.
+**Failure:**
+* System errors and restrictions.
+* Connectivity problem or server issue.
+
+### Notice Management
+* Admins can create and delete notices but can not edit notice . Notice date should be visible to everyone.
+**Success:**
+* Admin can create and delete notices.
+* Students can view notice with post date.
+**Failure:**
+* Admin encounters an error while creating or deleting notices.
+* Edit attempt.
+* Connectivity problem or server issue.
+
+## Non-Functional Requirements
+### Performance
+* System should be able to handle many users simulteniously.
+* Each operation should be completed with a fixed range of time.
+
+### Security
+* User passwords should be securely stored using encryption so that hackers can’t get any important information.
+
+### User Interface
+* The user interface should be user-friendly and dose not show anything that is not useful.
+* Responsive design for various devices (desktop, tablet, mobile) should be implemented also.
+
+### Reliability
+* The system should be available 24/7 with a minimal amount of downtime for maintenance so that user can trust the system .
+* Backups of the database should be performed regularly.
+
+### Compatibility
+* We can use the system using modern web browsers like Chrome, Firefox, Safari, Edge etc.
+
+### Documentation
+* Documentation is useful in many ways like updating and understanding the system easily.
+
+### Maintainability
+* Code should be well-organized and documented to facilitate future maintenance.
+* The system should be easily upgradable with new features.
+
+# System Features
+## User Registration
+Students can register on the systme by providing their personal information.
+
+## User Authentication
+Students and admins can login the system with valid ID and password.
+## Student Dashboard
+Personalized interface for students to view profiles and some other information like notice and result.
+## Admin Dashboard
+Exclusive access given to admins to manage all student information and access all information of students.
+## Information Management
+Admins can add, delete, or update student information like name, result etc.
+## Search Functionality
+Admins can search for any particular student based on name , id , hall , department etc.
+## Result Display
+Students can view view their own result.
+## Notice Management
+Admins can create and delete notices which are visible to all students.
+## Notice date display
+Everyone can see notice date.
+## Search and Reporting
+Admins can search for students and download or print student information lists with specific properties.
+
+# Other Nonfunctional Requirements
+## 5.1 Performance Requirements
+* Sign in within 25 seconds.
+* Search results shown within few seconds.
+* Valid authentication.
+* System should respond to any user interaction quickly.
+## 5.2 Safety Requirements
+Database may get crushed at any certain time due to virus or operating system failure. There for it is required to take the database backup so that the database is not lost.
+## 5.3 Security Requirements
+* System will use secure database.
+* Student can’t edit or modify existing information except their personal information.
+
+## 5.4 Software Quality Attributes
+* The system is easy to use.
+* The system will be easy to learn how to operate it.
+* The system provide uniform look and feel between all the web pages.
+* Data accuracy and integrity.
+* Performance efficiency.
+
+# Appendix A
+## Glossary
+* **SSL/TLS:** Cryptographic protocols called TLS (Transport Layer Security) and SSL (Secure Sockets Layer) are created to enable safe communication over computer networks, usually the internet..
+* **CI/CD:** Continuous Integration and Continuous Delivery, often known as Continuous Deployment, or CI/CD, is an acronym for a collection of procedures and equipment designed to streamline and enhance the software development, testing, and deployment processes.
+* **SQLite:** SQLite is a relational database management system (RDBMS) that is self-contained, serverless, and requires no configuration.
+* **Nginx:** Pronounce it "engine-x" Nginx is a well-known open-source web server and reverse proxy. It is renowned for its excellent concurrent connection management, scalability, and high performance.
+* **Sentry:** Sentry is an open-source platform that offers software applications real-time error tracking and monitoring.
+* **CAPTCHA:** CAPTCHA is a type of challenge–response test used in computing to determine whether the user is human in order to deter bot attacks and spam
