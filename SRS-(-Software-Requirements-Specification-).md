@@ -228,27 +228,27 @@ If the login is successful as admin then they can manage student information ,se
 * Code should be well-organized and documented to facilitate future maintenance.
 * The system should be easily upgradable with new features.
 
-# System Features
-## User Registration
+# 4. System Features
+## 4.1 User Registration
 Students can register on the systme by providing their personal information.
 
-## User Authentication
+## 4.2 User Authentication
 Students and admins can login the system with valid ID and password.
-## Student Dashboard
+## 4.3 Student Dashboard
 Personalized interface for students to view profiles and some other information like notice and result.
-## Admin Dashboard
+## 4.4 Admin Dashboard
 Exclusive access given to admins to manage all student information and access all information of students.
-## Information Management
+## 4.5 Information Management
 Admins can add, delete, or update student information like name, result etc.
-## Search Functionality
+## 4.6 Search Functionality
 Admins can search for any particular student based on name , id , hall , department etc.
-## Result Display
+## 4.7 Result Display
 Students can view view their own result.
-## Notice Management
+## 4.8 Notice Management
 Admins can create and delete notices which are visible to all students.
-## Notice date display
+## 4.9 Notice date display
 Everyone can see notice date.
-## Search and Reporting
+## 4.10 Search and Reporting
 Admins can search for students and download or print student information lists with specific properties.
 
 # 5. Other Nonfunctional Requirements
