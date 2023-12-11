@@ -112,7 +112,7 @@ Nginx or Apache: Use a web server like Nginx or Apache to serve static files and
 * Performance limitations on older or low-end devices.
 * Possible restrictions on network bandwidth that could impact response.
 * System scalability constraints with large user base or data volume.
-3. **Data Protection and Storage Contraints**
+3. **Data Protection and Storage Constraints**
 * Limited data storage capacity on the server.
 4. **Functionality Constraints**
 * Limited feature set in initial release with phased rollout of additional features.
