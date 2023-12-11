@@ -75,5 +75,3 @@ Conduct a study on documentation tools and report findings.
 ## **Next Steps** 
 
 Team members to complete the assigned actions before the next meeting. 
-
-**
