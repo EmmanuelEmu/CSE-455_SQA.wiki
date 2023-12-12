@@ -135,76 +135,96 @@ Nginx or Apache: Use a web server like Nginx or Apache to serve static files and
 
 # 3. Requirements
 ## 3.1 Functional Requirements
-### User Registration
+## User Registration
 * Students can register in the system
 * Student needs to provide some personal information like name , date of birth , academic information ,address, email,phone number etc to register.
-**Success:**
+### Success
 If student provides all required information for registration and after verifying all given information by the authority , If they think that all information provided by the student is valid then registration will be successful.
-**Failure:**
+### Failure:
 * If student dose not provide some information those are must required for registration.
 * Fake or invalid information provided by the student.
 * Poor internet connection during registration process or server issue.
 
-### User Authentication
+## User Authentication
 * Two types of user(Student and Admin) can login in the system.
 * System will varify their ID and Password before login.
-**Success:**
+### Success
 If user provide valid id and password and the internet connectivity is normal.
-**Failure:**
-* Wrong id and password. registration.
-* Attemp to login as an incorrect user type.
+### Failure
+* Wrong id and password.
+* Attempt to login as an incorrect user type.
 * Poor internet connection during registration process or server issue.
 
-### Student Dashboard
+## Student Login
 * There are two different user interface and access level for two different types of user.
-* Students can view their academic results and profile where admin can manage all student’s information.
-**Success:**
-After login successfully student can view their profile , results and notice.
-**Failure:**
-* Poor internet connection during registration process or server issue.
+* Students can see their academic results and profile .
 
-### Admin Dashboard
-* Admin can see student list, manage all student’s information and see details and search specific student.
-**Success:**
-If the login is successful as admin then they can manage student information ,search,post notice and update result.
-**Failure:**
-* Try to update any information by invalid value.
+### Success
+After login successfully student can view their profile , results and notice .
+### Failure
+* Wrong id and password.
+* Poor internet connection during login process or server issue
+
+## Student Profile Lookup and Search
+ Admin can see student list, manage all student’s information and see details and search specific student.
+### Success
+If the login is successful as admin then they can manage student information ,search student, print student list etc.
+### Failure
 * Search any information that doesn't exist.
-* Poor internet connection during registration process or server issue.
+* Poor internet connection during login process or server issue.
+* Search by wrong information or value.
 
-### Student Information Management
+## Add,update,delete student information
 * Admins can add, delete, or update student information like student id, name,update result etc.
 * Admins can search for a specific student based on criteria like name or ID or department or hall.
-**Success:[itemsep=0.1pt]**
+
+### Success
 * Admin successfully adds, deletes, or updates student information by providing valid values.
 * Admin searches for a specific student based on criteria like name, ID, department, or hall.
-**Failure:**
+
+### Failure
 * Poor internet connection during registration process or server issue.
 * Try add or update any information by invalid value.
 
-### Results and Notices
+
+### Post or Update Result
+* Admin can update student’s results.
 * Students can see their academic result which are uploaded by admin.
-* When admin post any notice all the students can see it.
-**Success:**
-* Students can view their academic results uploaded by the admin.
-* Students see notices posted by the admin.
-**Failure:**
+
+### Success
+* Admin can update result within a valid range for a valid student.
+* CGPA should be within 0.00 to 4.00.
+
+### Failure
 * System errors and restrictions.
 * Connectivity problem or server issue.
+* Update result by an invalid value(CGPA : 5).
 
-### Notice Management
-* Admins can create and delete notices but can not edit notice . Notice date should be visible to everyone.
-**Success:**
+
+## Add, delete Notice 
+Admins can create and delete notices but can not edit notice . Notice date should be visible to everyone.
+### Success
 * Admin can create and delete notices.
-* Students can view notice with post date.
-**Failure:**
+* Students can view notice with post date
+
+### Failure
 * Admin encounters an error while creating or deleting notices.
 * Edit attempt.
 * Connectivity problem or server issue.
 
+## Application Submission by Student
+Students can send application to admin by maintaining the given required format or in an organized way.
+### Success
+* Students can successfully submit applications to the admin through the system.
+* Maintain the application format.
+
+### Failure
+* If there's an issue with the submission process (technical errors, server issues) then the submission is not recorded.
+* If the application format is invalid.
+
 ## Non-Functional Requirements
 ### Performance
-* System should be able to handle many users simulteniously.
+* System should be able to handle many users simultaneously.
 * Each operation should be completed with a fixed range of time.
 
 ### Security
