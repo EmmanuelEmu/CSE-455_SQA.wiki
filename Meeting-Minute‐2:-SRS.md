@@ -18,17 +18,17 @@ Google Meet
 
 ## **Decisions**
 
-**1)** We discussed about software requirement specification of our project, specifically the student management system.
-**2)** We discussed about which type of content will be included in our software requirement specification.
-**3)** Discussed about distributing tasks among the team members.
+1. We discussed about software requirement specification of our project, specifically the student management system.
+1. We discussed about which type of content will be included in our software requirement specification.
+1. Discussed about distributing tasks among the team members.
  
 
 ## **Actions** 
 
-**1)** Introduction(chapter-1) will be written by Md. Ashraful Morsalin(AM) and Md. Ashadul Kibria(AK).
-**2)** Overall Description(chapter-2) will be written by Md. Mahfujur Rahman Khan(MK).
-**3)** Requirements(chapter-3) will be written by Durjoy Kumar Sutrodhar(DS).
-**4)** LATEX doc will be written by Emmanuel Hembrom(EH).
+1. Introduction(chapter-1) will be written by Md. Ashraful Morsalin(AM) and Md. Ashadul Kibria(AK).
+1. Overall Description(chapter-2) will be written by Md. Mahfujur Rahman Khan(MK).
+1. Requirements(chapter-3) will be written by Durjoy Kumar Sutrodhar(DS).
+1. LATEX doc will be written by Emmanuel Hembrom(EH).
 
 
 
