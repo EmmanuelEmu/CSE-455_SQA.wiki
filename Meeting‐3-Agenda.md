@@ -1,5 +1,4 @@
-## **Meeting Topic: Discussion on Selection of Architectural
-Design**
+## **Meeting Topic: Discussion on Selection of Architectural Design**
 
 
 ## **Date:** 
