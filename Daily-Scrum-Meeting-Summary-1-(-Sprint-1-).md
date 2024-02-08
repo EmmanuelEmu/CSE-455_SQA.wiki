@@ -4,9 +4,9 @@
 ### Meeting length: 10 minutes
 Daily task Progress:
 
-    1. IJM- Common page user interface and git push completed
-    2. RJS- Registration user interface and git push completed
-    3. MSA- Login user interface and git push completed
-    4. MIM- Implementation of Registration and Login and git push completed
-    5. TTP- Not completed because of departmental tour
+    1. EH- Common page user interface and git push completed
+    2. AK- Registration user interface and git push completed
+    3. AM- Login user interface and git push completed
+    4. DS- Implementation of Registration and Login and git push completed
+    5. MK- Not completed because of departmental tour
     
