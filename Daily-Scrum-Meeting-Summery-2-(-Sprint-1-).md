@@ -1,4 +1,4 @@
-### Date/Location: 09-January-2022, Google Meet
+### Date/Location: 09-February-2024, Google Meet
 ### Frequency: Daily
 ### Meeting length: 20 minutes
 
