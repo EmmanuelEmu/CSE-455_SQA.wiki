@@ -1,5 +1,5 @@
 # Scrum Summary
-### Date/Location: 08-January-2022, Department of CSE, JU
+### Date/Location: 08-February-2024, Department of CSE, JU
 ### Frequency: Daily
 ### Meeting length: 10 minutes
 Daily task Progress:
