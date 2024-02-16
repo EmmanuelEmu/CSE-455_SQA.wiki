@@ -4,7 +4,6 @@
 
 Daily Task Progress:
 
-
    MK: Unit testing had been done and git push completed
    DS: Unit testing had been done and git push completed
    AM: Unit testing had been done and git push completed
