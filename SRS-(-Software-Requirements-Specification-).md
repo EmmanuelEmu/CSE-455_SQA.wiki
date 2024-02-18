@@ -214,7 +214,7 @@ Admins can view student's result.
 ## 4.3 View Notice 
 Admins can view notices.
 ## 4.4 Admin can view total number of students and total number of departments and teachers. 
-## 4.5 Admin can view top 1o students and departments in homepage
+## 4.5 Admin can view top 10 students and departments in homepage
 
 # 5. Other Nonfunctional Requirements
 ## 5.1 Performance Requirements
