@@ -3,7 +3,7 @@ A Student Management System (SMS) is a System that handles the records of studen
 
 ## 1.1 Purpose
 The project is about to handle all the information of the student regarding admission, examination and performances. It also shows every notice of their corresponding departments. It aims to streamline administrative tasks, enhancing communication between administration and students to provide valuable insights into student performance and progress. The project aims at the following matters:
-* Automation of admission and enrolment as per category and available seats.
+* Automation of admission and enrollment as per category and available seats.
 * Managing information of student, faculty and courses.
 * Renovating information of all the students consistently.
 
@@ -14,18 +14,14 @@ The Software Requirements Specification will be used by administrators of the so
 The system facilitates the retrieval and management of student data in a user-friendly manner. Administrators will use it for overall system management and tracking student information and performance. Students will use it for accessing their academic information, results, important notices etc. Parents will use it for monitoring their child’s educational progress.
 
 ## 1.4 Product scope
-* Secure registration, login and profile facilities for students.
+* Secure registration, login and logout facilities for admin.
 * Admin can identify the student’s information details.
-* Admin can add and remove students.
-* Notice facilities for students so that they can get information about their institute.
-* Admins can create, update and delete notices.
-* Students can easily check their course enrollment and other information.
-* Students can easily find their semester results.
-* Maintaining the database of student information.
+* Admin can add and remove students, teachers and departments.
+* Admins can create and update notices.
 
 ## 1.5 Risk definition
 The typical risks that a student information management system will encounter are:
-* Weaknesses in authentication and authorization of student identities.
+* Weaknesses in authentication and authorization of admin identities.
 * Server crashes, unavailability of the system and technical issues.
 * Security risk is one of the major problems because hackers can breach the network and get information from the database.
 * The wrong result for the student is mistakenly posted.
@@ -37,14 +33,7 @@ This section includes details about what is and is not expected of our Student M
 The Student Management System (SMS), a web-based application, is intended to manage and arrange various aspects of a student’s life in an educational setting. The SMS primarily caters to two user groups: administrators and students. It provides a centralized platform to manage student records, progress, and academic outcomes.
 
 ## 2.2 User Classes and Characteristics
-### 2.2.1 Student
-* Enrolled in the educational institution
-* Access to student dashboard
-* View and update personal information
-* Access results and notices
-* Ability to search for information
-* Ability to generate reports
-### 2.2.2 Administrator
+### 2.2.1 Administrator
 * Manages the student management system
 * Access to student dashboard
 * Create, edit, and delete student accounts
@@ -53,16 +42,8 @@ The Student Management System (SMS), a web-based application, is intended to man
 * Generate reports
 
 ### 2.3 User Needs
-**1. Student**
-* Using their email address or other pertinent information, quickly create an account.
-* Create a strong password and get secure password recovery option.
-* Easily to the student dashboard after logging in successfully.
-* Update personal data, such as emergency contacts and contact details.
-* Get access to announcements and outcomes that are pertinent to their academic path.
-* Make use of the search feature to find specific information fast.
-* Create reports for your own records and comprehension of your academic progress.
 
-**2. Administrator**
+**1. Administrator**
 * Create, modify, and oversee student accounts with efficiency.
 * Assign suitable access privileges according to user roles, such as administrator and student.
 * Accurate data may be easily added, edited, and updated for students’ records..
@@ -124,46 +105,36 @@ Nginx or Apache: Use a web server like Nginx or Apache to serve static files and
 
 ### 2.6 Assumptions
 * There will be dependable internet connectivity available to users.
-* Users will be familiar with the fundamentals of using computers and surfing the web.
+* Admins will be familiar with the fundamentals of using computers and surfing the web.
 * The educational institution’s network will be the main application for the SMS.
 * Data privacy and security measures will be implemented to protect user information.
 * The SMS will be regularly maintained and updated to ensure optimal performance and security.
-* User registration will be done using valid email addresses or other unique identifiers.
-* Users will follow password security rules and generate strong passwords.
+* Admin registration will be done using valid email addresses or other unique identifiers.
+* Admins will follow password security rules and generate strong passwords.
 * Administrators will have the necessary authority and expertise to manage the SMS.
 * Data backups will be performed regularly to prevent data loss.
 
 # 3. Requirements
 ## 3.1 Functional Requirements
 ## User Registration
-* Students can register in the system
-* Student needs to provide some personal information like name , date of birth , academic information ,address, email,phone number etc to register.
+* Admins can register in the system
+* Admin needs to provide some personal information like user-name,email,password etc to register.
 ### Success
-If student provides all required information for registration and after verifying all given information by the authority , If they think that all information provided by the student is valid then registration will be successful.
+If admin provides all required information for registration, If they think that all information provided by him/her is valid then registration will be successful.
 ### Failure:
-* If student dose not provide some information those are must required for registration.
-* Fake or invalid information provided by the student.
+* If admin does not provide some information those are must required for registration.
+* Fake or invalid information provided by the admin.
 * Poor internet connection during registration process or server issue.
 
 ## User Authentication
-* Two types of user(Student and Admin) can login in the system.
-* System will varify their ID and Password before login.
+* Only admin can login in the system.
+* System will verify their ID and Password before login.
 ### Success
-If user provide valid id and password and the internet connectivity is normal.
+If admin provides valid id and password and the internet connectivity is normal.
 ### Failure
 * Wrong id and password.
 * Attempt to login as an incorrect user type.
 * Poor internet connection during registration process or server issue.
-
-## Student Login
-* There are two different user interface and access level for two different types of user.
-* Students can see their academic results and profile .
-
-### Success
-After login successfully student can view their profile , results and notice .
-### Failure
-* Wrong id and password.
-* Poor internet connection during login process or server issue
 
 ## Student Profile Lookup and Search
  Admin can see student list, manage all student’s information and see details and search specific student.
@@ -201,26 +172,14 @@ If the login is successful as admin then they can manage student information ,se
 * Update result by an invalid value(CGPA : 5).
 
 
-## Add, delete Notice 
-Admins can create and delete notices but can not edit notice . Notice date should be visible to everyone.
+## Add, Update Notice 
+Admins can create and update notices. 
 ### Success
-* Admin can create and delete notices.
-* Students can view notice with post date
+* Admin can create and update notices.
 
 ### Failure
-* Admin encounters an error while creating or deleting notices.
-* Edit attempt.
+* Admin encounters an error while creating or updating notices.
 * Connectivity problem or server issue.
-
-## Application Submission by Student
-Students can send application to admin by maintaining the given required format or in an organized way.
-### Success
-* Students can successfully submit applications to the admin through the system.
-* Maintain the application format.
-
-### Failure
-* If there's an issue with the submission process (technical errors, server issues) then the submission is not recorded.
-* If the application format is invalid.
 
 ## Non-Functional Requirements
 ### Performance
@@ -246,30 +205,17 @@ Students can send application to admin by maintaining the given required format 
 
 ### Maintainability
 * Code should be well-organized and documented to facilitate future maintenance.
-* The system should be easily upgradable with new features.
+* The system should be easily up gradable with new features.
 
 # 4. System Features
-## 4.1 User Registration
-Students can register on the systme by providing their personal information.
-
-## 4.2 User Authentication
-Students and admins can login the system with valid ID and password.
-## 4.3 Student Dashboard
-Personalized interface for students to view profiles and some other information like notice and result.
-## 4.4 Admin Dashboard
+## 4.1 Admin Dashboard
 Exclusive access given to admins to manage all student information and access all information of students.
-## 4.5 Information Management
-Admins can add, delete, or update student information like name, result etc.
-## 4.6 Search Functionality
-Admins can search for any particular student based on name , id , hall , department etc.
-## 4.7 Result Display
-Students can view view their own result.
-## 4.8 Notice Management
-Admins can create and delete notices which are visible to all students.
-## 4.9 Notice date display
-Everyone can see notice date.
-## 4.10 Search and Reporting
-Admins can search for students and download or print student information lists with specific properties.
+## 4.2 Result Display
+Admins can view student's result.
+## 4.3 View Notice 
+Admins can view notices.
+## 4.4 Admin can view total number of students and total number of departments and teachers. 
+## 4.5 Admin can view top 1o students and departments in homepage
 
 # 5. Other Nonfunctional Requirements
 ## 5.1 Performance Requirements
@@ -281,7 +227,6 @@ Admins can search for students and download or print student information lists w
 Database may get crushed at any certain time due to virus or operating system failure. There for it is required to take the database backup so that the database is not lost.
 ## 5.3 Security Requirements
 * System will use secure database.
-* Student can’t edit or modify existing information except their personal information.
 
 ## 5.4 Software Quality Attributes
 * The system is easy to use.
