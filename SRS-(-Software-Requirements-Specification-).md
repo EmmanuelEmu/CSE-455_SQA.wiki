@@ -160,7 +160,6 @@ If the login is successful as admin then they can manage student information ,se
 
 ### Post or Update Result
 * Admin can update student’s results.
-* Students can see their academic result which are uploaded by admin.
 
 ### Success
 * Admin can update result within a valid range for a valid student.
