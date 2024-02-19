@@ -13,4 +13,5 @@
    3. We will have to open separate channel for individual sprints in discord.
    4. All members need to have proper knowledge about unit testing procedure and tools.
    5. We will have to update the code to have proper view of the individual pages.
-   6. Rest of the things that we did were well enough.
+   6. We will have to create a separate wiki page for project planning of individual sprints.
+   7. Rest of the things that we did were well enough.
