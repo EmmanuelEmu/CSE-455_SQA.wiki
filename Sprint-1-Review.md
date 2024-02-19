@@ -5,13 +5,13 @@
 
 # Decisions About Overall Sprint Cycles:
 
-   1. We have implemented many functions in this sprint but didn't include the functionalities that will be done in sprint-2 in SRS. It should be clearly       mentioned in the SRS.
-   2. Daily scrum details should be modified. Three things should be included in the meeting summary:
-          i. What was the task?
-         ii. What were the difficulties?
-        iii. What is today's plan?
-   3. We will have to open separate channel for individual sprints in discord.
-   4. All members need to have proper knowledge about unit testing procedure and tools.
-   5. We will have to update the code to have proper view of the individual pages.
-   6. We will have to create a separate wiki page for project planning of individual sprints.
-   7. Rest of the things that we did were well enough.
+   1. 1. We have implemented many functions in this sprint but didn't include the functionalities that will be done in sprint-2 in SRS. It should be clearly       mentioned in the SRS.
+1.    2. Daily scrum details should be modified. Three things should be included in the meeting summary:
+1.             i. What was the task?
+1.            ii. What were the difficulties?
+1.           iii. What is today's plan?
+1.    We will have to open separate channel for individual sprints in discord.
+1.    All members need to have proper knowledge about unit testing procedure and tools.
+1.    We will have to update the code to have proper view of the individual pages.
+1.    We will have to create a separate wiki page for project planning of individual sprints.
+1.    Rest of the things that we did were well enough.
