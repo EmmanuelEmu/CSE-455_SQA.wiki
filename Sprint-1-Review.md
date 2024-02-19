@@ -1,4 +1,4 @@
-### Attendees: Md. Mahfujur Rahman Khan(MK), Durjoy Kumar Sutrodhar (DS), Md. Ashraful Morsalin (AM), Emmanuel Hembrom (EH), Md. Ashadul Kibria (AK)
+### Attendees: Md. Mahfujur Rahman Khan (MK), Durjoy Kumar Sutrodhar (DS), Md. Ashraful Morsalin (AM), Emmanuel Hembrom (EH), Md. Ashadul Kibria (AK)
 ### Date/Location: 18-Feb-2024
 ### Start Time: 10:30pm
 ### End Time: 10:50pm
