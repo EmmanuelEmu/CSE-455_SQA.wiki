@@ -12,4 +12,5 @@
         iii. What is today's plan?
    3. We will have to open separate channel for individual sprints in discord.
    4. All members need to have proper knowledge about unit testing procedure and tools.
-   5. Rest of the things that we did were well enough.
+   5. We will have to update the code to have proper view of the individual pages.
+   6. Rest of the things that we did were well enough.
