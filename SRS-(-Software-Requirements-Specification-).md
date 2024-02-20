@@ -2,8 +2,7 @@
 A Student Management System (SMS) is a System that handles the records of student regarding their information and admission part. A Student Management System (SMS) is designed to help universities for management of their students. This software serves as a centralized repository for managing, processing, and retrieving student data through-out their academic journey. Viewing student data, managing their information and reshuffling, board, semester, faculty and for examination, subject management, scheduling exam, result and related issues are made simple and easy. There are systems where custom search capabilities will be available in finding student information and student records. This functionality can make the system easier to navigate and to use effectively within times. SMS keeps personal data in a form that can be easily accessed and analyzed within a moment to help students.
 
 ## 1.1 Purpose
-The project is about to handle all the information of the student regarding admission, examination and performances. It also shows every notice of their corresponding departments. It aims to streamline administrative tasks, enhancing communication between administration and students to provide valuable insights into student performance and progress. The project aims at the following matters:
-* Automation of admission and enrollment as per category and available seats.
+The project is about to handle all the information of the students. It also shows every notice of their corresponding departments. It aims to streamline administrative tasks, enhancing communication between administration and students to provide valuable insights into student performance and progress. The project aims at the following matters:
 * Managing information of student, faculty and courses.
 * Renovating information of all the students consistently.
 
@@ -157,6 +156,14 @@ If the login is successful as admin then they can manage student information ,se
 * Poor internet connection during registration process or server issue.
 * Try add or update any information by invalid value.
 
+## Add, update Teacher information
+* Admins can add or update teacher information like teacher id, name etc.
+
+### Success
+* Admin successfully add or update teacher information by providing valid values.
+
+### Failure
+* Try add or update any information by invalid value.
 
 ### Post or Update Result
 * Admin can update student’s results.
@@ -169,6 +176,16 @@ If the login is successful as admin then they can manage student information ,se
 * System errors and restrictions.
 * Connectivity problem or server issue.
 * Update result by an invalid value(CGPA : 5).
+
+
+## Add, update Department information
+* Admins can add or update department information like  department name, location, rank, email etc.
+
+### Success
+* Admin successfully add or update department information by providing valid values.
+
+### Failure
+* Try add or update any information by invalid value.
 
 
 ## Add, Update Notice 
