@@ -36,4 +36,4 @@
 ## Daily progress:
   1. Implementing TDD test cases for update student function and writing update student code based on the test requirements.
 ## Impediments:
-   1. Getting error for update student functions code based on the TDD test case requirements. Trying to fixed it
+   1. Getting error for update student function code based on the TDD test case requirements. Trying to fixed it
