@@ -12,7 +12,7 @@
    1. Implementing TDD test cases for update teacher function and writing update teacher code based on the test requirements.
 ## Impediments:
    1. Found some bugs(system was not redirecting proper html template during 
-      sorting). Trying to fixed it.
+      sorting). Trying to fix it.
 
 # DS
 ## Daily task progress:
@@ -24,16 +24,16 @@
 ## Daily task progress:
    1. Implementing TDD test cases for update notice function and writing update notice code based on the test requirements.
 ## Impediments:
-   1. Didn't found any issue.
+   1. Didn't find any issue.
 
 # MK
 ## Daily progress:
   1. Implementing TDD test cases for update department function and writing update department code based on the test requirements.
 ## Impediments:
-   1. Didn't found any issue.
+   1. Didn't find any issue.
 
 # AK
 ## Daily progress:
   1. Implementing TDD test cases for update student function and writing update student code based on the test requirements.
 ## Impediments:
-   1. Getting error for update student function code based on the TDD test case requirements. Trying to fixed it
+   1. Getting error for update student function code based on the TDD test case requirements. Trying to fix it
