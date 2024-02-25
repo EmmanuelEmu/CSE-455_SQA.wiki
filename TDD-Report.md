@@ -12,3 +12,6 @@
 ## Flows of Process (FOP)
 1. In Root Project Repo “base”: creating a file test_settings.py
 ![](https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/wiki-images/settings.PNG)
+
+2.2. In Root Project Repo “ecom”: creating a file pytest.ini
+![](https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/wiki-images/pytest-ini.PNG)
