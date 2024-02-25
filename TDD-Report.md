@@ -11,4 +11,4 @@
 
 ## Flows of Process (FOP)
 1. In Root Project Repo “base”: creating a file test_settings.py
-
+![](https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/wiki-images/settings.PNG)
