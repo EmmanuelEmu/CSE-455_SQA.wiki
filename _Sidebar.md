@@ -15,7 +15,7 @@
 <!---------------------------------[ Buttons ]--------------------------------->
 [Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
 
-3. Testing tools
+3.Testing tools
 [![Button Icon]][Link-3]
 <!----------------------------------------------------------------------------->
 [Link-3]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/Testing_Tool.pdf
