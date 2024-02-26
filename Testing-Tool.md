@@ -18,8 +18,8 @@ The `pytest` framework makes it easy to write small, readable tests, and can sca
 Installing `pytest-django` will also automatically install the latest version of `pytest`. `pytest-django` uses `pytest`’s plugin system and can be used right away after installation; there is nothing more to configure.
 
 **powershell**
-_pip install pytest_
-_pip install pytest-django_
+* _pip install pytest_
+* _pip install pytest-django_
 
 ## Project Structure
 
