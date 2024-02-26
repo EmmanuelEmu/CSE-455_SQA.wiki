@@ -18,9 +18,9 @@ The `pytest` framework makes it easy to write small, readable tests, and can sca
 Installing `pytest-django` will also automatically install the latest version of `pytest`. `pytest-django` uses `pytest`’s plugin system and can be used right away after installation; there is nothing more to configure.
 
 **powershell**
-* _pip install pytest_
-* _pip install pytest-django_
-***
+`* _pip install pytest_`
+`* _pip install pytest-django_`
+
 
 
 ## Project Structure
@@ -38,7 +38,7 @@ Organize  project's test files in a way that follows the Django conventions. Typ
 When using pytest-django, django-admin.py or manage.py is not used to run tests. This makes it possible to invoke pytest and other plugins with all its different options directly.
 > Use the following command to run  tests:
 * Pytest
-***
+
 
 
 
