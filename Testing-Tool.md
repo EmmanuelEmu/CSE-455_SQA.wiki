@@ -18,8 +18,8 @@ The `pytest` framework makes it easy to write small, readable tests, and can sca
 Installing `pytest-django` will also automatically install the latest version of `pytest`. `pytest-django` uses `pytest`’s plugin system and can be used right away after installation; there is nothing more to configure.
 
 **powershell**
-`* _pip install pytest_`
-`* _pip install pytest-django_`
+* _pip install pytest_
+* _pip install pytest-django_
 
 
 
@@ -27,11 +27,11 @@ Installing `pytest-django` will also automatically install the latest version of
 
 Organize  project's test files in a way that follows the Django conventions. Typically, tests are placed in the "tests" directory within each Django app.
 
-*   MY_project/
-*           MY_app/
-*                 tests/
-*                      test_models.py
-*                      test_views.py
+`*   MY_project/`
+`*           MY_app/`
+`*                 tests/`
+`*                      test_models.py`
+`*                      test_views.py`
 
 
 # Running Tests: 
