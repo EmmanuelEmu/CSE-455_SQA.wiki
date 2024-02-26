@@ -19,7 +19,7 @@ Installing `pytest-django` will also automatically install the latest version of
 
 ```powershell
 pip install pytest
-pip install pytest-django```
+pip install pytest-django``
 
 # Project Structure
 
