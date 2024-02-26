@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `pytest` framework makes it easy to write small, readable tests, and can scale to support complex functional testing for applications and libraries.`pytest` and `pytest-django` seamlessly integrate with standard Django test suites as well as Nose test suites, providing a convenient and efficient testing framework for Django project. Their compatibility allows to effortlessly pick up and run existing tests with minimal configuration.
+The `pytest` framework makes it easy to write small, readable tests and can scale to support complex functional testing for applications and libraries.`pytest` and `pytest-django` seamlessly integrate with standard Django test suites as well as Nose test suites, providing a convenient and efficient testing framework for Django project. Their compatibility allows to effortlessly pick up and run existing tests with minimal configuration.
 
 ### Features:
 
@@ -41,15 +41,16 @@ When using pytest-django, django-admin.py or manage.py is not used to run tests.
 
 
 # Database Handling:
-`pytest-django` provides useful fixtures for handling database transactions in tests. Utilize `django_db_setup` and `django_db_blocker` fixtures for effective database testing:
+`pytest-django` provides useful fixtures for handling database transactions in tests. Utilize `django_db_setup` and `django_db_blocker` fixtures for effective database testing:  
 **# test_views.py**  
 
 _import pytest_  
 _from your_app.views import YourView_  
-_@pytest.mark.django_db_  
+  
 _def test_view_function(django_db_setup, django_db_blocker):_  
-    _# Your test logic here_  
+    _# test logic here_  
 
+The `pytest` framework makes it easy to write small, readable tests and can scale to support complex functional testing for applications and libraries.
 
 
 
