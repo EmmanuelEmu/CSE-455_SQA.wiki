@@ -1,4 +1,7 @@
 **Resources**
 
-* [* [<span style="background-color:#f1c40f; padding: 10px 20px; border-radius: 5px; color: white; text-decoration: none;">Button Text</span>](URL)
-](URL)
+[![Button Icon]][Link]
+<!----------------------------------------------------------------------------->
+[Link]: # 'Link with example title.'
+<!---------------------------------[ Buttons ]--------------------------------->
+[Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
