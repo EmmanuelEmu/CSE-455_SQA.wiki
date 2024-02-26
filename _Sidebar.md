@@ -6,3 +6,11 @@
 [Link]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/Test%20Driven%20Development.pdf
 <!---------------------------------[ Buttons ]--------------------------------->
 [Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
+
+
+2. Unit testing report 
+[![Button Icon]][Link]
+<!----------------------------------------------------------------------------->
+[Link]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/unit_testing.pdf
+<!---------------------------------[ Buttons ]--------------------------------->
+[Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
