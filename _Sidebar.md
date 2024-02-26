@@ -4,4 +4,4 @@
 <!----------------------------------------------------------------------------->
 [Link]: # 'Link with example title.'
 <!---------------------------------[ Buttons ]--------------------------------->
-[<kbd> <br> Title <br> </kbd>][Link]
+[Button Example]: https://img.shields.io/badge/Title-37a779?style=for-the-badge
