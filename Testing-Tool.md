@@ -40,6 +40,17 @@ When using pytest-django, django-admin.py or manage.py is not used to run tests.
 * Pytest
 
 
+# Database Handling:
+`pytest-django` provides useful fixtures for handling database transactions in tests. Utilize `django_db_setup` and `django_db_blocker` fixtures for effective database testing:
+**# test_views.py**  
+
+_import pytest_  
+_from your_app.views import YourView_  
+_@pytest.mark.django_db_  
+_def test_view_function(django_db_setup, django_db_blocker):_  
+    _# Your test logic here_  
+
+
 
 
 
