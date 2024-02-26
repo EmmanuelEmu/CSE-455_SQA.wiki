@@ -1,7 +1,7 @@
 **Resources**
 
-[TDD Testing Report][Link]
 
+1. TDD test report
 [Link]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/Test%20Driven%20Development.pdf
 [![Badge]][Link]
 
