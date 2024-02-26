@@ -32,4 +32,13 @@ Organize  project's test files in a way that follows the Django conventions. Typ
 *                      test_views.py
 
 
+# Running Tests: 
+When using pytest-django, django-admin.py or manage.py is not used to run tests. This makes it possible to invoke pytest and other plugins with all its different options directly.
+> Use the following command to run  tests:
+* Pytest
+***
+
+
+
+
 
