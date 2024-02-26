@@ -21,3 +21,11 @@
 [Link-3]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/Testing_Tool.pdf
 <!---------------------------------[ Buttons ]--------------------------------->
 [Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
+
+
+4. Documentation <br/>
+[![Button Icon]][Link-4]
+<!----------------------------------------------------------------------------->
+[Link-4]: http://127.0.0.1:5500/docs/_build/html/index.html
+<!---------------------------------[ Buttons ]--------------------------------->
+[Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
