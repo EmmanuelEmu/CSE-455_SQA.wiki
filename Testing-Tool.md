@@ -25,6 +25,11 @@ Installing `pytest-django` will also automatically install the latest version of
 
 Organize  project's test files in a way that follows the Django conventions. Typically, tests are placed in the "tests" directory within each Django app.
 
+*   MY_project/
+*           MY_app/
+*                 tests/
+*                      test_models.py
+*                      test_views.py
 
 
 
