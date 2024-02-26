@@ -20,7 +20,7 @@ Installing `pytest-django` will also automatically install the latest version of
 ```powershell
 pip install pytest
 pip install pytest-django
-
+'''
 # Project Structure
 
 Organize your project's test files in a way that follows the Django conventions. Typically, tests are placed in the "tests" directory within each Django app.
