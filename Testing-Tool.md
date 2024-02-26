@@ -29,4 +29,6 @@ Organize  project's test files in a way that follows the Django conventions. Typ
                 tests/
                      test_models.py
                      test_views.py
+***
+
 
