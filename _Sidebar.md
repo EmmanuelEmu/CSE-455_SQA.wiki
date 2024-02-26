@@ -36,3 +36,11 @@
 [Link-5]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/Continuous__Integration__ReportCIR.pdf
 <!---------------------------------[ Buttons ]--------------------------------->
 [Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
+
+
+6. Continuous Integration(CI) testing tools Report <br/>
+[![Button Icon]][Link-6]
+<!----------------------------------------------------------------------------->
+[Link-6]: https://github.com/EmmanuelEmu/CSE-455_SQA/blob/main/Resources/CI_Tools_GithubAction.pdf
+<!---------------------------------[ Buttons ]--------------------------------->
+[Button Icon]: https://img.shields.io/badge/Installation-EF2D5E?style=for-the-badge&logoColor=white&logo=DocuSign
