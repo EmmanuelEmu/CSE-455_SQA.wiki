@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `pytest` framework makes it easy to write small, readable tests, and can scale to support complex functional testing for applications and libraries.`pytest` and `pytest-django` seamlessly integrate with standard Django test suites as well as Nose test suites, providing a convenient and efficient testing framework for your Django project. Their compatibility allows you to effortlessly pick up and run existing tests with minimal configuration.
+The `pytest` framework makes it easy to write small, readable tests, and can scale to support complex functional testing for applications and libraries.`pytest` and `pytest-django` seamlessly integrate with standard Django test suites as well as Nose test suites, providing a convenient and efficient testing framework for Django project. Their compatibility allows to effortlessly pick up and run existing tests with minimal configuration.
 
 ### Features:
 
@@ -17,10 +17,10 @@ The `pytest` framework makes it easy to write small, readable tests, and can sca
 
 Installing `pytest-django` will also automatically install the latest version of `pytest`. `pytest-django` uses `pytest`’s plugin system and can be used right away after installation; there is nothing more to configure.
 
-```powershell
-pip install pytest
-pip install pytest-django
-``
-# Project Structure
+**powershell**
+_pip install pytest_
+_pip install pytest-django_
+
+## Project Structure
 
 Organize your project's test files in a way that follows the Django conventions. Typically, tests are placed in the "tests" directory within each Django app.
